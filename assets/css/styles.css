@@ -1687,6 +1687,12 @@ h3 {
   color: #a3ead0;
 }
 
+.project-identity-platform {
+  background: linear-gradient(135deg, rgba(63, 132, 255, 0.26), rgba(72, 198, 208, 0.2));
+  border-color: rgba(86, 214, 245, 0.4);
+  color: #b7ecff;
+}
+
 #projects h3 {
   margin: 0;
   font-size: clamp(1.02rem, 1.5vw, 1.15rem);
@@ -1871,6 +1877,14 @@ h3 {
 
 #projects.projects-animate .project-entry:nth-child(4)::before {
   animation-delay: 0.5s;
+}
+
+#projects.projects-animate .project-entry:nth-child(5) {
+  animation-delay: 0.52s;
+}
+
+#projects.projects-animate .project-entry:nth-child(5)::before {
+  animation-delay: 0.58s;
 }
 
 #projects.projects-animate .project-status,
