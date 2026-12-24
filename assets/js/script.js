@@ -8,11 +8,6 @@ const contactForm = document.querySelector("#contact-form");
 const contactStatus = document.querySelector("#contact-status");
 const bottomPrev = document.querySelector("#bottom-prev");
 const bottomNext = document.querySelector("#bottom-next");
-const homeSection = document.querySelector("#home");
-const aboutSection = document.querySelector("#about");
-const solutionsSection = document.querySelector("#solutions");
-const projectsSection = document.querySelector("#projects");
-const reachoutSection = document.querySelector("#reachout");
 const sectionIds = Array.from(sections).map((section) => section.id);
 
 if (yearNode) {
@@ -43,101 +38,6 @@ function setActiveSection(id) {
 
   setActiveLink(targetId);
   updateBottomNavigator(targetId);
-
-  if (targetId === "home") {
-    triggerHomeAnimation();
-  } else if (homeSection) {
-    homeSection.classList.remove("home-animate");
-  }
-
-  if (targetId === "about") {
-    triggerAboutAnimation();
-  } else if (aboutSection) {
-    aboutSection.classList.remove("about-animate");
-  }
-
-  if (targetId === "solutions") {
-    triggerSolutionsAnimation();
-  } else if (solutionsSection) {
-    solutionsSection.classList.remove("solutions-animate");
-  }
-
-  if (targetId === "projects") {
-    triggerProjectsAnimation();
-  } else if (projectsSection) {
-    projectsSection.classList.remove("projects-animate");
-  }
-
-  if (targetId === "reachout") {
-    triggerReachoutAnimation();
-  } else if (reachoutSection) {
-    reachoutSection.classList.remove("reachout-animate");
-  }
-}
-
-function triggerSolutionsAnimation() {
-  if (!solutionsSection) {
-    return;
-  }
-
-  solutionsSection.classList.remove("solutions-animate");
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      solutionsSection.classList.add("solutions-animate");
-    });
-  });
-}
-
-function triggerHomeAnimation() {
-  if (!homeSection) {
-    return;
-  }
-
-  homeSection.classList.remove("home-animate");
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      homeSection.classList.add("home-animate");
-    });
-  });
-}
-
-function triggerAboutAnimation() {
-  if (!aboutSection) {
-    return;
-  }
-
-  aboutSection.classList.remove("about-animate");
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      aboutSection.classList.add("about-animate");
-    });
-  });
-}
-
-function triggerProjectsAnimation() {
-  if (!projectsSection) {
-    return;
-  }
-
-  projectsSection.classList.remove("projects-animate");
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      projectsSection.classList.add("projects-animate");
-    });
-  });
-}
-
-function triggerReachoutAnimation() {
-  if (!reachoutSection) {
-    return;
-  }
-
-  reachoutSection.classList.remove("reachout-animate");
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      reachoutSection.classList.add("reachout-animate");
-    });
-  });
 }
 
 const initialHash = window.location.hash.replace("#", "");
