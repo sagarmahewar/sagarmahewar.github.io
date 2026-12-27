@@ -15,6 +15,8 @@ const studioCollection = studio.querySelector(".studio-collection-list");
 const studioClose = studio.querySelector(".studio-close");
 const studioExplore = studio.querySelector(".studio-explore");
 DhS4BRCN1j7
+  hDhS4BRCN1j7
+    S4BRCN1j7
   let studioTrigger = null;
 let instagramScriptPromise;
 let studioLoadId = 0;
